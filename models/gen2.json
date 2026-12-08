@@ -1,0 +1,15 @@
+{
+  "kind": "linear",
+  "feature_keys": [
+    "expected_total_minus_best_opponent",
+    "hidden_count",
+    "near_complete_columns"
+  ],
+  "coefficients": {
+    "expected_total_minus_best_opponent": 0.7279195424310362,
+    "hidden_count": 0.7785121378473068,
+    "near_complete_columns": 0.03723467508451537
+  },
+  "intercept": -1.3254660063587442,
+  "target": "mean_margin_vs_best_opponent"
+}

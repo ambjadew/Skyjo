@@ -1,0 +1,21 @@
+{
+  "kind": "linear",
+  "feature_keys": [
+    "expected_total_minus_best_opponent",
+    "hidden_count",
+    "near_complete_columns",
+    "min_opponent_hidden_count",
+    "hidden_count_x_endgame",
+    "near_complete_x_endgame"
+  ],
+  "coefficients": {
+    "expected_total_minus_best_opponent": 1.571147954314725,
+    "hidden_count": -4.09179598222223,
+    "near_complete_columns": -0.016349477455294234,
+    "min_opponent_hidden_count": 6.13409478668944,
+    "hidden_count_x_endgame": 0.0,
+    "near_complete_x_endgame": 0.0
+  },
+  "intercept": -10.445629747051166,
+  "target": "mean_margin_vs_best_opponent"
+}

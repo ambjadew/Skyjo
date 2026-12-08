@@ -1,0 +1,42 @@
+{
+  "base": {
+    "target": "mean_margin_vs_best_opponent",
+    "feature_keys": [
+      "expected_total_minus_best_opponent",
+      "hidden_count",
+      "near_complete_columns"
+    ],
+    "coefficients": {
+      "expected_total_minus_best_opponent": 1.8768625395176746,
+      "hidden_count": 0.28556788104713665,
+      "near_complete_columns": -0.5249728905500837
+    },
+    "intercept": 2.8213604792086926,
+    "r_squared": 0.6130269034313085,
+    "n": 150
+  },
+  "urgency": {
+    "target": "mean_margin_vs_best_opponent",
+    "feature_keys": [
+      "expected_total_minus_best_opponent",
+      "hidden_count",
+      "near_complete_columns",
+      "min_opponent_hidden_count",
+      "hidden_count_x_endgame",
+      "near_complete_x_endgame"
+    ],
+    "coefficients": {
+      "expected_total_minus_best_opponent": 2.061957438928135,
+      "hidden_count": -6.907214883893771,
+      "near_complete_columns": -0.4288234098701249,
+      "min_opponent_hidden_count": 8.29016344488318,
+      "hidden_count_x_endgame": -1.0421548603556596,
+      "near_complete_x_endgame": 0.8779720544252937
+    },
+    "intercept": -4.128061744079281,
+    "r_squared": 0.6821636957280981,
+    "n": 150
+  },
+  "n_rows": 150,
+  "n_urgent_rows": 4
+}
